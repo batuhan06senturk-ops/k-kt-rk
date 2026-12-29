@@ -1,0 +1,17 @@
+name: KokturkCore
+version: '${version}'
+main: tr.kokturk.core.KokturkCore
+api-version: '26.3'
+description: KÖKTÜRK MMORPG sunucusunun ana eklentisi
+commands:
+  kokturk:
+    description: KÖKTÜRK ana komutu
+    usage: /kokturk [yardim|bilgi|yenile]
+    permission: kokturk.use
+permissions:
+  kokturk.use:
+    description: Temel KÖKTÜRK komutları
+    default: true
+  kokturk.admin:
+    description: KÖKTÜRK yönetim işlemleri
+    default: op
